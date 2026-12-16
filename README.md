@@ -13,7 +13,7 @@ My work code is proprietary, so what's here are earlier projects:
 | [Adaptive Driving Assistance System](https://github.com/vanditpatel/Adaptive-Driving-Assistance-System) | Lane-keeping, sign-detecting robot car: Raspberry Pi vision in C++ and OpenCV, Arduino motor control |
 | [Raspberry Pi Light Swarm](https://github.com/vanditpatel/RaspberryPi-Light-Swarm-Monitoring-System) | Six ESP8266 nodes that elect a master over UDP and report to a Raspberry Pi |
 | [Arduino Projects](https://github.com/vanditpatel/Arduino-Projects) | Practice sketches: sensors, displays, keypads, RFID, Bluetooth, GSM and robot cars |
-| [Autonomous UAV Swarm](https://vanditpatel.github.io/projects/uav-swarm.html) | Drone swarm that turns YOLOv5 detections on a Jetson Nano into GPS coordinates (case study) |
+| [Autonomous UAV Swarm](https://github.com/vanditpatel/Autonomous-UAV-Swarm-for-Extensive-Surveillance) | Drone swarm that turns YOLOv5 detections on a Jetson Nano into GPS coordinates; the repo has the DroneKit flight tests and LiDAR data collection ([case study](https://vanditpatel.github.io/projects/uav-swarm.html)) |
 
 **Tools:** C · C++ · Python · FreeRTOS · STM32 · ESP32 · SPI / I²C / UART / USB / Ethernet / EtherCAT · ROS · OpenCV
 
